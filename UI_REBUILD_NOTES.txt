@@ -1,0 +1,20 @@
+DailyFit Streamlit Premium UI rebuild
+
+What is preserved:
+- Email/password sign-in and registration with PBKDF2 password hashes
+- SQLite local mode and Supabase PostgreSQL mode
+- The classic DailyFit home dashboard: greeting, Today workout card, three feature tiles, quote carousel on the right
+- Scheduled Workouts with session/pause/rest timers, Diet with sample/custom/photo logging, Progress with 14-day activity strip, Friends, Challenges, Shorts upload/URL/like/report, Trainer, Account, Notifications, Settings and Support Centre
+- 15 motivational quotes shown after login only
+- 9:15 portrait styling for Shorts videos
+
+What is fixed:
+- Removed the orphan .df-auth-panel HTML wrapper that rendered as an empty rounded box above the login form
+- Replaced it with a real st.container(border=True) so all login widgets are inside one actual card
+- Removed the same split-HTML wrapper around Shorts video and applied styling directly to Streamlit's video widget
+- Added a live workout timer, pause/resume, rest countdown and set checklist
+- Added meal-photo logging (manual food/calorie confirmation; no AI recognition) and Shorts URL/report support
+- Restored the classic dashboard hierarchy and improved card, button, input, navigation, background and quote styling
+- Kept the rest-day plan entry and safe fallback
+
+This is a Streamlit-native layout. It preserves the original DailyFit branding and feature flow, but not the pixel-identical HTML DOM from the prior Flask website.

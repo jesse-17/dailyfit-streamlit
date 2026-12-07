@@ -1,0 +1,16 @@
+DAILYFIT STREAMLIT CLOUD CHECKLIST
+
+1. Push this whole project to a GitHub repository (private is allowed after granting Streamlit access).
+2. In Streamlit Community Cloud, create an app from that repository.
+3. Main file path: streamlit_app.py
+4. Use Python 3.12 in the deployment settings.
+5. In the app's Secrets field, add:
+
+DATABASE_URL = "postgresql+psycopg://<user>:<password>@<supabase-pooler-host>:<port>/postgres"
+
+6. Deploy, then register a test account.
+7. Sign out and sign in again.
+8. Create a workout, log a meal, post a small video, and verify these are still present after the app restarts.
+9. Do not upload .streamlit/secrets.toml, .env, CSV account files, or local SQLite database files.
+
+Do not send DATABASE_URL or the database password through chat or commit them to GitHub.
